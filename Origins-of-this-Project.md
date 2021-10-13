@@ -1,7 +1,7 @@
 The starting fragments for this project arose from a screen described in [this paper](https://www.nature.com/articles/s41467-021-25166-6). The site "C-terminus B", of interest to this project, also has the number "site 16" and the name (007-other) from the FTMap group.
 You can find the fragments structure and the PDBID in the [supporting information](https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-021-25166-6/MediaObjects/41467_2021_25166_MOESM1_ESM.pdf).
 
-<a href="url"><img src="https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/blob/main/Wiki%20files/C-terminusB.png?raw=true" align="centre" height="190" ></a>
+<a href="url"><img src="https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/blob/main/Wiki%20files/C-terminusB.png?raw=true" align="centre" height="300" ></a>
 
 
 
