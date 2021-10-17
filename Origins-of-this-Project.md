@@ -5,7 +5,7 @@ You can find the fragments structure and the PDBID in the [supporting informatio
 
 <a href="url"><img src="https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/blob/main/Wiki%20files/C-terminusB.png?raw=true" align="centre" height="300" ></a>
 
-[An initial analysis of the fragments bound to site C-terminus-B was performed by @H-agha with suggestions for compounds to buy and/or make carried out by @mattodd, @TomkUCL and @edwintse](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/2).
+[An initial analysis of the fragments bound to site C-terminus-B, and derivation of the first pharmacophore model, was performed by @H-agha with suggestions for compounds to buy and/or make carried out by @mattodd, @TomkUCL and @edwintse](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/2).
 
 
 
