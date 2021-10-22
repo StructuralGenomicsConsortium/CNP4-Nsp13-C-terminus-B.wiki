@@ -7,5 +7,9 @@ You can find the fragments structure and the PDBID in the [supporting informatio
 
 [An initial analysis of the fragments bound to site C-terminus-B, and derivation of the first pharmacophore model, was performed by @H-agha with suggestions for compounds to buy and/or make carried out by @mattodd, @TomkUCL and @edwintse](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/2).
 
+## Other Sources/Studies of Nsp13 Inhibitors
+
+An [Oct 2020 _in silico_ study](https://pubs.acs.org/doi/10.1021/acs.jpclett.0c02421) identified two known drugs, [Cepharanthine](https://en.wikipedia.org/wiki/Cepharanthine) and [Lumacaftor](https://en.wikipedia.org/wiki/Lumacaftor), as inhibitors.
+
 
 
