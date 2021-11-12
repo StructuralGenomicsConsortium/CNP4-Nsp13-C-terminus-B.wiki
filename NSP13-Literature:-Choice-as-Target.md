@@ -12,5 +12,6 @@ Further literature can be added here.
 
 Coronavirus helicases: attractive and unique targets of antiviral drug-development and therapeutic patents
 https://www.tandfonline.com/doi/full/10.1080/13543776.2021.1884224
+
 Abstract:
 Introduction: Coronaviruses encode a helicase that is essential for viral replication and represents an excellent antiviral target. However, only a few coronavirus helicase inhibitors have been patented. These patents include drug-like compound SSYA10-001, aryl diketo acids (ADK), and dihydroxychromones. Additionally, adamantane-derived bananins, natural flavonoids, one acrylamide derivative [(E)-3-(furan-2-yl)-N-(4-sulfamoylphenyl)acrylamide], a purine derivative (7-ethyl-8-mercapto-3-methyl-3,7-dihydro-1 H-purine-2,6-dione), and a few bismuth complexes. The IC50 of patented inhibitors ranges between 0.82 μM and 8.95 μM, depending upon the assays used. Considering the urgency of clinical interventions against Coronavirus Disease-19 (COVID-19), it is important to consider developing antiviral portfolios consisting of small molecules.
