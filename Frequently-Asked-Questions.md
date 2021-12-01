@@ -1,0 +1,1 @@
+The SGC Open Chemistry Networks FAQs page is [here](https://www.thesgc.org/sgc-open-chemistry-networks/faq). For any other queries, start an Issue on this repository or email chemistry@thesgc.org.
