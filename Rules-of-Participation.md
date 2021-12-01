@@ -1,0 +1,2 @@
+You can read about the full [rules](https://www.thesgc.org/sgc-open-chemistry-networks/terms-of-use), or a simpler [FAQs](https://www.thesgc.org/sgc-open-chemistry-networks/faq) page, and you can learn about the role of the [Sir James Murray Project Champions](https://www.thesgc.org/sgc-open-chemistry-networks/champions-program). 
+The licence for everything in this Open Chemistry Networks Project is [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
