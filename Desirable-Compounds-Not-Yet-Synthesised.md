@@ -1,0 +1,1 @@
+Discussions regarding the synthesis of desired molecules will be posted in the "Planning for the synthesis of the "made" compounds" thread: https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/1.
