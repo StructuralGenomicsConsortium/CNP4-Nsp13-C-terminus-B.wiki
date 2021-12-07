@@ -9,7 +9,7 @@ Hebaalla Agha (@H-agha) from University of North Carolina has carried out the fi
 
 Discussions regarding the synthesis of desired molecules will be posted in the "Planning for the synthesis of the "made" compounds" thread: https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/1. 
 
-Weekly progress updates discussed during the nsp13 mini-meetings will be posted here: https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/4
+Weekly progress updates discussed during the nsp13 mini-meetings will be posted in the UCL Nsp13 minimeetings thread: https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/4 .
 
 
 
