@@ -1,6 +1,6 @@
 # Welcome to the Synthetic Chemistry Overview Wiki page. 
 
-Thomas Knight (PhD student), Dr Edwin Tse (Postdoctoral Research Fellow) and Jemima Haque (visiting student) form the medicinal chemistry team as part of the Matthew H Todd Research Group at UCL School of Pharmacy in London, UK. 
+Dr Edwin Tse (Postdoctoral Research Fellow), Thomas Knight (PhD student), and Jemima Haque (visiting student) form the medicinal chemistry team as part of the Matthew H Todd Research Group at UCL School of Pharmacy in London, UK. 
 
 Our objective is the synthesis of novel molecules that can target druggable pockets on the SARS-CoV-2 nsp13 (helicase) to inhibit the ability of current and future SARS-CoV variants to replicate their RNA and hence disrupt the coronavirus' life cycle, thus providing new small-molecule medicines for the treatment of SARS-CoV infection in humans.   
 
