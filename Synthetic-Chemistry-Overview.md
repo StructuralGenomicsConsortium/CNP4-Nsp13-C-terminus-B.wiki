@@ -11,5 +11,5 @@ Discussions regarding the synthesis of desired molecules will be posted in the "
 
 Weekly progress updates discussed during the nsp13 mini-meetings will be posted in the "UCL Nsp13 minimeetings thread": https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/4 .
 
-
+As discussed in issue #9 (https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/9), our first 5 made fragment compounds, along with 10 purchased compounds from Enamine, were shipped to Dr Joseph Newman at Oxford University for soaking with the nsp13 protein on 02/12/2021. The soaking results will be posted in the same issue once available, and will inform the next round of synthesis for the synthetic Med Chem team at UCL. 
 
