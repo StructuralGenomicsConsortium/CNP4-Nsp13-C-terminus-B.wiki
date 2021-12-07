@@ -4,6 +4,6 @@ Thomas Knight (PhD student), Dr Edwin Tse (Postdoctoral Research Fellow) and Jem
 
 Our objective is the synthesis of novel molecules that can target druggable pockets on the SARS-CoV-2 nsp13 (helicase) to inhibit the ability of current and future SARS-CoV variants to replicate their RNA and hence disrupt the coronavirus' life cycle, thus providing new small-molecule medicines for the treatment of SARS-CoV infection in humans.   
 
-Hebaalla Agha (@H-agha) from University of North Carolina has carried out the first round of docking experiments which has so far guided our synthesis of non-purchasable small molecules. 
+Hebaalla Agha (@H-agha) from University of North Carolina has carried out the first round of docking experiments which has so far guided the synthesis of our non-purchasable small molecules. Konstantin (UNC) and Linda (UCL) are continuing docking experiments on purchasable compounds from Enamine. So far the docking team have identified three potentially druggable pockets which we intend to screen our "made" molecules against.  
 
 
