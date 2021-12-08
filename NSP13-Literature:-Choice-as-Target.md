@@ -15,3 +15,12 @@ https://www.tandfonline.com/doi/full/10.1080/13543776.2021.1884224
 
 Abstract:
 Introduction: Coronaviruses encode a helicase that is essential for viral replication and represents an excellent antiviral target. However, only a few coronavirus helicase inhibitors have been patented. These patents include drug-like compound SSYA10-001, aryl diketo acids (ADK), and dihydroxychromones. Additionally, adamantane-derived bananins, natural flavonoids, one acrylamide derivative [(E)-3-(furan-2-yl)-N-(4-sulfamoylphenyl)acrylamide], a purine derivative (7-ethyl-8-mercapto-3-methyl-3,7-dihydro-1 H-purine-2,6-dione), and a few bismuth complexes. The IC50 of patented inhibitors ranges between 0.82 μM and 8.95 μM, depending upon the assays used. Considering the urgency of clinical interventions against Coronavirus Disease-19 (COVID-19), it is important to consider developing antiviral portfolios consisting of small molecules.
+
+## NSP13 Druggability
+The following study assesses the druggability of Nsp13 using computational fragment screening:
+https://doi.org/10.1371/journal.pone.0246181
+
+Abstract:
+Solvent mapping and free energy calculations were used to identify and characterise favourable small-molecule binding sites for an aromatic ring (Benzene) on Nsp13. Ligand efficiencies were then calculated and compared using fragment screening. Notably, Nsp13 and S2 had lower LE than Nsp12 and 16. However, they were able to identify a favourable allosteric site on the N-terminal of ZBD along with other sites that showed potential for small ligand drug targets. LE for the N-terminal of the ZBD domain for site 01, 02 and 03 were 0.31, 0.25 and 0.25 respectively. Site 32 on ADP ribose binding site was 0.19.
+
+
