@@ -16,6 +16,9 @@ https://www.tandfonline.com/doi/full/10.1080/13543776.2021.1884224
 Abstract:
 Introduction: Coronaviruses encode a helicase that is essential for viral replication and represents an excellent antiviral target. However, only a few coronavirus helicase inhibitors have been patented. These patents include drug-like compound SSYA10-001, aryl diketo acids (ADK), and dihydroxychromones. Additionally, adamantane-derived bananins, natural flavonoids, one acrylamide derivative [(E)-3-(furan-2-yl)-N-(4-sulfamoylphenyl)acrylamide], a purine derivative (7-ethyl-8-mercapto-3-methyl-3,7-dihydro-1 H-purine-2,6-dione), and a few bismuth complexes. The IC50 of patented inhibitors ranges between 0.82 μM and 8.95 μM, depending upon the assays used. Considering the urgency of clinical interventions against Coronavirus Disease-19 (COVID-19), it is important to consider developing antiviral portfolios consisting of small molecules.
 
+Furthermore, in a recent study, a FRET-based helicase assay was developed and used for high-throughput inhibitor screening testing of 5000 pharmaceutical molecules. Two novel inhibitors: suramin and a kinase inhibitor, FPA-124 - with a micromolar IC50 of∼9mM -, were found to inhibit nsp13 in vitro and exhibit antiviral activity against SARS-CoV-2 in a cell culture model. These have lower IC50a gainst nsp13 in vitro and lower antiviral EC50 in cell-based assays than the two already published myricetin and SSYA10-001 nsp13 inhibitors.
+Reference: https://doi.org/10.1042/BCJ20210201
+
 ## NSP13 Druggability
 The following study assesses the druggability of Nsp13 using computational fragment screening:
 https://doi.org/10.1371/journal.pone.0246181
@@ -23,5 +26,4 @@ https://doi.org/10.1371/journal.pone.0246181
 Abstract:
 Solvent mapping and free energy calculations were used to identify and characterise favourable small-molecule binding sites for an aromatic ring (Benzene) on Nsp13. Ligand efficiencies were then calculated and compared using fragment screening. Notably, Nsp13 and S2 had lower LE than Nsp12 and 16. However, they were able to identify a favourable allosteric site on the N-terminal of ZBD along with other sites that showed potential for small ligand drug targets. LE for the N-terminal of the ZBD domain for site 01, 02 and 03 were 0.31, 0.25 and 0.25 respectively. Site 32 on ADP ribose binding site was 0.19.
 
-Furthermore, in a recent study, a FRET-based helicase assay was developed and used for high-throughput inhibitor screening testing of 5000 pharmaceutical molecules. Two novel inhibitors: suramin and a kinase inhibitor, FPA-124 - with a micromolar IC50 of∼9mM -, were found to inhibit nsp13 in vitro and exhibit antiviral activity against SARS-CoV-2 in a cell culture model. These have lower IC50a gainst nsp13 in vitro and lower antiviral EC50 in cell-based assays than the two already published myricetin and SSYA10-001 nsp13 inhibitors.
-Reference: https://doi.org/10.1042/BCJ20210201
+
