@@ -9,6 +9,9 @@ Hebaalla Agha (@H-agha) from University of North Carolina has carried out the fi
 
 Discussions regarding the synthesis of desired molecules will be posted in the "Planning for the synthesis of the "made" compounds" thread: https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/1. 
 
+Our first set of "purchased" and "made" compounds were shipped to Oxford University for soaking against nsp13 (see thread for further discussion: ), the structures of which are shown below. 
+![Untitled Wiley-9](https://user-images.githubusercontent.com/18062981/143869899-7ec1a857-13c2-4081-bd9e-15a9cf29c90e.jpeg)
+
 
 
 Weekly progress updates discussed during the nsp13 mini-meetings will be posted in the "UCL Nsp13 minimeetings thread": https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/4 .
