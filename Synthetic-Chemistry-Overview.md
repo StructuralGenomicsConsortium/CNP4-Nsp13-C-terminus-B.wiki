@@ -8,7 +8,7 @@ Our objective is the synthesis of novel molecules that can target druggable pock
 Please read https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/wiki/Origins-of-this-Project for further details. 
 
 ## Background:
-Hebaalla Agha (@H-agha) from University of North Carolina has carried out the first round of docking experiments which has so far guided the synthesis of our non-purchasable small molecules, Thread: https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/2 . Konstantin Popov (UNC Chapel Hill, @kipUNC) and Linda Patio (MPharm Student at UCL) are continuing docking experiments on purchasable compounds from Enamine. So far the docking team have identified three potentially druggable pockets which we intend to screen our "made" and "purchasable" molecules against. 
+Hebaalla Agha (@H-agha) from University of North Carolina has carried out the first round of docking experiments which has so far guided the synthesis of our non-purchasable small molecules, thread here: https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/2 . Konstantin Popov (UNC Chapel Hill, @kipUNC) and Linda Patio (MPharm Student at UCL) are continuing docking experiments on purchasable compounds from Enamine. So far the docking team have identified three potentially druggable pockets which we intend to screen our "made" and "purchasable" molecules against. 
 
 ## Progress Updates and Discussions:
 Discussions regarding the synthesis of desired molecules will be posted in the "Planning for the synthesis of the "made" compounds" thread: https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/1. 
