@@ -26,4 +26,6 @@ https://doi.org/10.1371/journal.pone.0246181
 Abstract:
 Solvent mapping and free energy calculations were used to identify and characterise favourable small-molecule binding sites for an aromatic ring (Benzene) on Nsp13. Ligand efficiencies were then calculated and compared using fragment screening. Notably, Nsp13 and S2 had lower LE than Nsp12 and 16. However, they were able to identify a favourable allosteric site on the N-terminal of ZBD along with other sites that showed potential for small ligand drug targets. LE for the N-terminal of the ZBD domain for site 01, 02 and 03 were 0.31, 0.25 and 0.25 respectively. Site 32 on ADP ribose binding site was 0.19.
 
+Here are some further papers relating to nsp13 as an antiviral target for SARS-CoV-2:
+[Nsp13 (helicase) background .pdf](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/files/8222549/Nsp13.helicase.background.pdf)
 
