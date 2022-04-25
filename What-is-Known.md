@@ -3,7 +3,20 @@ This section includes literature on what is known about the SARS-CoV helicase (n
 
 ### Potential druggable allosteric binding pockets of SARS-CoV-2 Helicase (nsp13)
 
-* A 2022 molecular dynamics paper claims to have identified four potential allosteric binding pockets between domains 1A and 2A, in a region away from the ATP and the nucleic acid active sites.
+
 **Molecular dynamics simulations of the flexibility and inhibition of SARS-CoV-2 NSP 13 helicase**
 **B.A. Raubenolt et al. Journal of Molecular Graphics and Modelling 112 (2022) 108122.**
 **https://doi.org/10.1016/j.jmgm.2022.108122**
+
+This 2022 molecular dynamics paper claims to have identified four potential allosteric binding pockets between domains 1A and 2A, in a region away from the ATP and the nucleic acid active sites. The key points are;
+
+* The catalytic function of the helicase (nsp13) is to separate double-stranded nucleic acids; the protein hydrolyses nucleoside triphosphate molecules (most often ATP), a chemical reaction that ultimately produces the mechanical energy required for the helicase to change conformations during each step of the unwinding process. 
+* The flexibility of the protein, essential to its function, also might make helicases a challenge for structure-based drug design. 
+* Inhibitor design could benefit from a better understanding of the flexibility of the helicase both with and without an inhibitor present. 
+* Molecular dynamics simulations (Replica Exchange with Dynamical Scaling, REDS) method is used to predict alternative structures that the protein adopts, revealing the large-scale motion of the SARS-CoV-2 NSP 13 helicase.
+* The large-scale motion of the protein involves movement of the 2A domain, relative to the other domains, including the neighbouring domain 1A - a possible means to suppress the flexibility of the helicase might include designing an inhibitor to bind at the interface between domains 1A and 2A, in a region away from both the ATP binding site and the nucleic acid binding channel. 
+* To restrict the motion of domain 2A, the inhibitor would ideally reside at a site with residues that are involved in domain motion but moving in opposite directions, as in a hinge or shear motion. The molecule would potentially inhibit the motion by interacting with the residues that need to move in opposite directions. 
+
+* The analysis of the domain motion reveals potential allosteric sites - 4 out of 17 drug binding sites identified using P2Rank were found at the interface between domains 1A and 2A. 
+* To further quantify the motions of nsp13, a principal component (PC) analysis was done.
+* The PC map analysis suggests that pockets 3 and 4 might be good targets for a non-competitive inhibitor, which could limit the flexibility of domain 2A - if an inhibitor could make simultaneous contact with residues SER264, ALA267, and ASN268 on domain 1A and LUS460 and LYS 462 on domain 2A, it could reduce the movement of both PC1 and PC2. In pocket 3, an inhibitor in contact with ASN265 and ARG442 might reduce the movement of PC2. 
