@@ -4,7 +4,7 @@ This section includes literature on what is known about the SARS-CoV helicase (n
 ### Potential druggable allosteric binding pockets of SARS-CoV-2 Helicase (nsp13)
 
 
-**Molecular dynamics simulations of the flexibility and inhibition of SARS-CoV-2 NSP 13 helicase**
+**Molecular dynamics simulations of the flexibility and inhibition of SARS-CoV-2 NSP 13 helicase.**
 **B.A. Raubenolt et al. Journal of Molecular Graphics and Modelling 112 (2022) 108122.**
 **https://doi.org/10.1016/j.jmgm.2022.108122**
 
