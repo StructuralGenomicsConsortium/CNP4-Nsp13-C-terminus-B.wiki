@@ -1,14 +1,15 @@
 This section includes literature on what is known about the SARS-CoV helicase (nsp13), its role in the viral life cycle, its mechanism of action, and potential allosteric pockets & inhibitors. This section will be reviewed and updated periodically with recent literature in order to keep an up-to-date overview of this potential antiviral target.   
 ![image](https://user-images.githubusercontent.com/92033163/165075419-f208a457-dd6d-46be-b8cf-c5ef28729666.png)
 
-### Potential druggable allosteric binding pockets of SARS-CoV-2 Helicase (nsp13)
+## Potential druggable allosteric binding pockets of SARS-CoV-2 Helicase (nsp13)
 
 
 **Molecular dynamics simulations of the flexibility and inhibition of SARS-CoV-2 NSP 13 helicase.**
 **B.A. Raubenolt et al. Journal of Molecular Graphics and Modelling 112 (2022) 108122.**
 **https://doi.org/10.1016/j.jmgm.2022.108122**
 
-This 2022 molecular dynamics paper claims to have identified four potential allosteric binding pockets between domains 1A and 2A, in a region away from the ATP and the nucleic acid active sites. The key points are;
+This 2022 molecular dynamics paper claims to have identified four potential allosteric binding pockets between domains 1A and 2A, in a region away from the ATP and the nucleic acid active sites. 
+### The key points are;
 
 * The catalytic function of the helicase (nsp13) is to separate double-stranded nucleic acids; the protein hydrolyses nucleoside triphosphate molecules (most often ATP), a chemical reaction that ultimately produces the mechanical energy required for the helicase to change conformations during each step of the unwinding process. 
 * The flexibility of the protein, essential to its function, also might make helicases a challenge for structure-based drug design. 
@@ -21,3 +22,10 @@ This 2022 molecular dynamics paper claims to have identified four potential allo
 * To further quantify the motions of nsp13, a principal component (PC) analysis was done.
 * The PC map analysis suggests that pockets 3 and 4 might be good targets for a non-competitive inhibitor, which could limit the flexibility of domain 2A - if an inhibitor could make simultaneous contact with residues SER264, ALA267, and ASN268 on domain 1A and LUS460 and LYS 462 on domain 2A, it could reduce the movement of both PC1 and PC2. In pocket 3, an inhibitor in contact with ASN265 and ARG442 might reduce the movement of PC2. 
 * The druggability of the pockets was assessed through virtual screening - docking into pocket 3 gave the most promising binding scores, with a top-scoring compound making hydrogen bonds with ASN265, THR440, and ARG442, in addition to hydrophobic interactions between the benzyl group and ALA446, VAL449, and the methyl group on THR440, thereby making significant contacts with residues on both domains 1A and 2A. 
+
+### Conclusions; 
+1. The simulations revealed that the NSP13 helicase, both with and without an inhibitor at the ATP site, is highly flexible. 
+2. The largest structural changes involve the motion of domain 2A, relative to the other domains - 43% of the fluctuations of the protein is captured in the first two principal components, both of which involve large-amplitude motion of domain 2A. 
+3. The flexibility of the helicase might be altered with an inhibitor to bind at the interface between domains 1A and A, in a region away from the ATP and the nucleic acid active sites. 
+4. Four potential drug-binding pockets were identified between domains 1A and 2A. 
+5. Using both the suitability of the pocket for drug binding and the indication that it is involved in domain motion, one pocket was identified as a promising allosteric binding site. 
