@@ -24,8 +24,17 @@ This 2022 molecular dynamics paper claims to have identified four potential allo
 * The druggability of the pockets was assessed through virtual screening - docking into pocket 3 gave the most promising binding scores, with a top-scoring compound making hydrogen bonds with ASN265, THR440, and ARG442, in addition to hydrophobic interactions between the benzyl group and ALA446, VAL449, and the methyl group on THR440, thereby making significant contacts with residues on both domains 1A and 2A. 
 
 ### Conclusions; 
+
 1. The simulations revealed that the NSP13 helicase, both with and without an inhibitor at the ATP site, is highly flexible. 
+
 2. The largest structural changes involve the motion of domain 2A, relative to the other domains - 43% of the fluctuations of the protein is captured in the first two principal components, both of which involve large-amplitude motion of domain 2A. 
+
 3. The flexibility of the helicase might be altered with an inhibitor to bind at the interface between domains 1A and A, in a region away from the ATP and the nucleic acid active sites. 
+
 4. Four potential drug-binding pockets were identified between domains 1A and 2A. 
+
 5. Using both the suitability of the pocket for drug binding and the indication that it is involved in domain motion, one pocket was identified as a promising allosteric binding site. 
+
+6. The proposed allosteric site is in a different location on the protein than some previously proposed allosteric sites for SARS-CoV and SARS-CoV-2 NSP13 helicase. 
+
+7. X-ray crystallographic fragment screening previously identified a possible allosteric site between the 1A and 2A domains (F. Von Delft et al. Nat. Commun. 12 (2021) 4848. - this site (as determined from the 5RMB and 5RMF structures) makes contact with the residues GLN281, LYS 430, PRO434, and PHY437 on domain 1A, and residues TYR457, ASP458, and LYS460 on domain 2A. These residues are in a similar region to one of these binding pockets (pocket 3) identified from the molecular dynamic simulation.  
