@@ -17,7 +17,7 @@ Potential allosteric pocket fragments:
 ![image](https://user-images.githubusercontent.com/92033163/165919593-badefdb0-bf56-4160-bdb9-281d40eca202.png)
 
 
-**Fig 1.** 3D model of the SARS-CoV-2 helicase (nsp13). Chain A = blue, Chain B = pink. Residues surrounding the pocket of interest are GL-498, ARG=502, ASN-503, PRO-504, and GLU-591. PDB ID: 5XRL. 
+**Fig 1.** 3D model of the SARS-CoV-2 helicase homodimer (nsp13). Chain A = blue, Chain B = pink. Residues surrounding the pocket of interest are GL-498, ARG=502, ASN-503, PRO-504, and GLU-591. PDB ID: 5XRL. 
 
 
 ## Section 1) Literature on potential druggable allosteric pockets of SARS-CoV-2 Helicase (nsp13)
