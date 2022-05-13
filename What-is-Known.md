@@ -3,7 +3,10 @@ This section includes literature on what is known about the SARS-CoV helicase (n
 NSP13 contains 5 domains, a N-terminal Zinc binding domain (ZBD, grey) that coordinates 3 structural Zinc ions, a helical “stalk” domain (orange), a beta-barrel 1B domain (pink) and two “RecA like” helicase subdomains 1A (yellow) and 2A (green) that contain the residues responsible for nucleotide binding and hydrolysis.
 
 Two sites of interest identified in the PANDDA analysis from Joe Newman at Oxford are the RNA-binding site located between the Rec1A and Rec2A, and also those fragments at a possible allosteric pocket at the N-terminus of the RecA2 domain. These sites are shown in the PyMOL figure below with the bound fragments shown in each site, generated from the PDB files of the nsp13 homodimer from the original paper: https://doi.org/10.1038/s41467-021-25166-6
-For simplicity's sake, only the B chain is shown here, whilst those fragments bound to the A chain have been left in but the A chain itself is removed. 
+For simplicity's sake, only the B chain is shown here, whilst those fragments bound to the A chain have been left in but the A chain itself is removed. The .py ZIP file for the nsp13 homodimer with fragments bound can be found here and visualised using the free software, PyMOL. 
+
+**PyMOL zip file:** 
+[nsp13 homodimer with fragments bound ZBD grey, Stalk orange, 1B pink, Rec1A yellow, RecA2 green.zip](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/files/8686467/nsp13.homodimer.with.fragments.bound.ZBD.grey.Stalk.orange.1B.pink.Rec1A.yellow.RecA2.green.zip)
 
 ![image](https://user-images.githubusercontent.com/92033163/168250783-749c5323-6840-474d-88b5-ccd9f38a889d.png). 
 
@@ -13,7 +16,8 @@ ATP-site fragments:
 
 Potential allosteric pocket fragments:
 
-![image](https://user-images.githubusercontent.com/92033163/168250573-1382f389-b785-4c25-bb8b-98bb956e61b0.png)
+![image](http
+[nsp13 B chain only with fragments; ZBD green, Stalk peach, 1B purple, Rec1A yellow, RecA2 pink.zip](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-
 
 ![image](https://user-images.githubusercontent.com/92033163/165919593-badefdb0-bf56-4160-bdb9-281d40eca202.png)
 
