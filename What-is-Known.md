@@ -3,14 +3,13 @@ This section includes literature on what is known about the SARS-CoV helicase (n
 Two sites of interest identified in the PANDDA analysis from Joe Newman at Oxford are the RNA-binding site located between the Rec1A (yellow) and Rec2A (pink) and those at a possible allosteric pocket at the N-terminus of the RecA2 domain (pink). These sites are shown in the PyMOL figure below with the bound fragments shown in each site, generated from the PDB files from the original paper:
 ![image](https://user-images.githubusercontent.com/92033163/167805272-23f320e2-80b7-4b54-ae31-d717a5500582.png)
 
-RNA-site fragments:
+ATP-site fragments:
 
-![image](https://user-images.githubusercontent.com/92033163/167805562-b6f8a6f0-aed0-4274-86a6-ab9f1a2fc6ea.png)
+![image](https://user-images.githubusercontent.com/92033163/168250317-0ce3bf9a-f20c-4628-98ca-72b6c621ea21.png)
 
 Potential allosteric pocket fragments:
 
-![image](https://user-images.githubusercontent.com/92033163/167805709-38432da5-fab8-4abf-a21b-89737a0bfc69.png)
-
+![image](https://user-images.githubusercontent.com/92033163/168250573-1382f389-b785-4c25-bb8b-98bb956e61b0.png)
 
 ![image](https://user-images.githubusercontent.com/92033163/165919005-db51f1f7-66bc-45c1-be4d-4739aa5c2dbe.png)
 ![image](https://user-images.githubusercontent.com/92033163/165919139-ac751993-8517-4864-be92-fdaab87b80cf.png)
