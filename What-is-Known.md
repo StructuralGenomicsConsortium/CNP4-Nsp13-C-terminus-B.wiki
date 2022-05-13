@@ -15,6 +15,8 @@ ATP-site fragments:
 ![image](https://user-images.githubusercontent.com/92033163/168250317-0ce3bf9a-f20c-4628-98ca-72b6c621ea21.png)
 
 Potential allosteric pocket fragments:
+![image](https://user-images.githubusercontent.com/92033163/168284753-6ca6c340-bed3-4514-a2ad-cfeff9c9bcd6.png)
+
 
 ![image](http
 [nsp13 B chain only with fragments; ZBD green, Stalk peach, 1B purple, Rec1A yellow, RecA2 pink.zip](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-
