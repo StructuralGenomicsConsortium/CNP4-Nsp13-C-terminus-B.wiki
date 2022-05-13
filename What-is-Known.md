@@ -10,7 +10,7 @@ For simplicity's sake, only the B chain is shown here, whilst those fragments bo
 
 ![image](https://user-images.githubusercontent.com/92033163/168250783-749c5323-6840-474d-88b5-ccd9f38a889d.png). 
 
-ATP-site fragments:
+ATP-site fragments, with native phosphate anions (red/orange spheres):
 
 ![image](https://user-images.githubusercontent.com/92033163/168250317-0ce3bf9a-f20c-4628-98ca-72b6c621ea21.png)
 
