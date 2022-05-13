@@ -1,7 +1,11 @@
 This section includes literature on what is known about the SARS-CoV helicase (nsp13), its role in the viral life cycle, its mechanism of action, and potential allosteric pockets & inhibitors. This section will be reviewed and updated periodically with recent literature in order to keep an up-to-date overview of this potential antiviral target.   
 
-Two sites of interest identified in the PANDDA analysis from Joe Newman at Oxford are the RNA-binding site located between the Rec1A (yellow) and Rec2A (pink) and those at a possible allosteric pocket at the N-terminus of the RecA2 domain (pink). These sites are shown in the PyMOL figure below with the bound fragments shown in each site, generated from the PDB files from the original paper:
-![image](https://user-images.githubusercontent.com/92033163/167805272-23f320e2-80b7-4b54-ae31-d717a5500582.png)
+NSP13 contains 5 domains, a N-terminal Zinc binding domain (ZBD, grey) that coordinates 3 structural Zinc ions, a helical “stalk” domain (orange), a beta-barrel 1B domain (pink) and two “RecA like” helicase subdomains 1A (yellow) and 2A (green) that contain the residues responsible for nucleotide binding and hydrolysis.
+
+Two sites of interest identified in the PANDDA analysis from Joe Newman at Oxford are the RNA-binding site located between the Rec1A and Rec2A, and also those fragments at a possible allosteric pocket at the N-terminus of the RecA2 domain. These sites are shown in the PyMOL figure below with the bound fragments shown in each site, generated from the PDB files of the nsp13 homodimer from the original paper: https://doi.org/10.1038/s41467-021-25166-6
+For simplicity's sake, only the B chain is shown here, whilst those fragments bound to the A chain have been left in but the A chain itself is removed. 
+
+![image](https://user-images.githubusercontent.com/92033163/168250783-749c5323-6840-474d-88b5-ccd9f38a889d.png). 
 
 ATP-site fragments:
 
@@ -11,12 +15,10 @@ Potential allosteric pocket fragments:
 
 ![image](https://user-images.githubusercontent.com/92033163/168250573-1382f389-b785-4c25-bb8b-98bb956e61b0.png)
 
-![image](https://user-images.githubusercontent.com/92033163/165919005-db51f1f7-66bc-45c1-be4d-4739aa5c2dbe.png)
-![image](https://user-images.githubusercontent.com/92033163/165919139-ac751993-8517-4864-be92-fdaab87b80cf.png)
 ![image](https://user-images.githubusercontent.com/92033163/165919593-badefdb0-bf56-4160-bdb9-281d40eca202.png)
 
 
-**Fig 1.** 3D model of the SARS-CoV-2 helicase homodimer (nsp13). Chain A = blue, Chain B = pink. Residues surrounding the pocket of interest are GL-498, ARG=502, ASN-503, PRO-504, and GLU-591. PDB ID: 5XRL. 
+**Fig 1.** Residues surrounding the pocket of interest are GL-498, ARG=502, ASN-503, PRO-504, and GLU-591. PDB ID: 5XRL. 
 
 
 ## Section 1) Literature on potential druggable allosteric pockets of SARS-CoV-2 Helicase (nsp13)
