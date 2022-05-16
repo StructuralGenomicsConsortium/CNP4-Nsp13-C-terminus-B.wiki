@@ -1,15 +1,14 @@
 This section includes literature on what is known about the SARS-CoV helicase (nsp13), its role in the viral life cycle, its mechanism of action, and potential allosteric pockets & inhibitors. This section will be reviewed and updated periodically with recent literature in order to keep an up-to-date overview of this potential antiviral target.   
 
-NSP13 contains 5 domains, a N-terminal Zinc binding domain (ZBD, grey) that coordinates 3 structural Zinc ions, a helical “stalk” domain (orange), a beta-barrel 1B domain (pink) and two “RecA like” helicase subdomains 1A (yellow) and 2A (green) that contain the residues responsible for nucleotide binding and hydrolysis.
-
-Two sites of interest identified in the PANDDA analysis from Joe Newman at Oxford are the RNA-binding site located between the Rec1A and Rec2A, and also those fragments at a possible allosteric pocket at the N-terminus of the RecA2 domain. These sites are shown in the PyMOL figure below with the bound fragments shown in each site, generated from the PDB files of the nsp13 homodimer from the original paper: https://doi.org/10.1038/s41467-021-25166-6
-For simplicity's sake, only the B chain is shown here, whilst those fragments bound to the A chain have been left in but the A chain itself is removed. The .py ZIP file for the nsp13 homodimer with fragments bound can be found here and visualised using the free software, PyMOL. 
+NSP13 contains 5 domains, a N-terminal Zinc binding domain (ZBD, grey) that coordinates 3 structural Zinc ions, a helical “stalk” domain (orange), a beta-barrel 1B domain (pink) and two “RecA like” helicase subdomains 1A (yellow) and 2A (green) that contain the residues responsible for nucleotide binding and hydrolysis. 
 
 The ATP-binding site can be seen occupied by the ANP-bound nsp13 monomer (PDB ID 7NN0), and is situated at the cleft between the Rec1A and Re2A domains:
  
 ![image](https://user-images.githubusercontent.com/92033163/168617049-9a1d6289-f5b3-4c3a-b853-12c84964f304.png)
 ![image](https://user-images.githubusercontent.com/92033163/168617504-5831d0dc-6aef-4140-b5a0-d2559787b9e5.png)
 
+Two sites of interest identified in the PANDDA analysis from Joe Newman at Oxford are the RNA-binding site located between the Rec1A and Rec2A, and also those fragments at a possible allosteric pocket at the N-terminus of the RecA2 domain. These sites are shown in the PyMOL figure below with the bound fragments shown in each site, generated from the PDB files of the nsp13 homodimer from the original paper: https://doi.org/10.1038/s41467-021-25166-6
+For simplicity's sake, only the B chain is shown here, whilst those fragments bound to the A chain have been left in but the A chain itself is removed. The .py ZIP file for the nsp13 homodimer with fragments bound can be found here and visualised using the free software, PyMOL.
 
 **PyMOL zip file:** 
 [nsp13 homodimer with fragments bound ZBD grey, Stalk orange, 1B pink, Rec1A yellow, RecA2 green.zip](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/files/8686467/nsp13.homodimer.with.fragments.bound.ZBD.grey.Stalk.orange.1B.pink.Rec1A.yellow.RecA2.green.zip)
