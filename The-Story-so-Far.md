@@ -1,6 +1,6 @@
 ### Direct Elaboration of Initial Fragments
 
-The [initial five fragments that were found to be bound to the site of interest](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/wiki/Origins-of-this-Project) were analysed by @H-agha and led to the development of a [pharmacophore model](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/2). 
+The [initial five fragments that were found to be bound to the site of interest](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/wiki/Origins-of-this-Project) were analysed by @H-agha and led to the development of a [pharmacophore model](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/2) (Oct 2021). 
 
 ![image](https://user-images.githubusercontent.com/92033163/141487658-9a933640-35ef-4116-ad1e-60ed3d628870.png). 
 
