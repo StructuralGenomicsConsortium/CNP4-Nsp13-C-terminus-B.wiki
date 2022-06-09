@@ -4,7 +4,7 @@ The [initial five fragments that were found to be bound to the site of interest]
 
 ![image](https://user-images.githubusercontent.com/92033163/141487658-9a933640-35ef-4116-ad1e-60ed3d628870.png). 
 
-With additional suggestions from @mattodd, @TomkUCL and @edwintse, this [led to suggestions for compounds to buy and/or make](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/1). There was simultaneous discussion (started by @tmw20653) of potential cyclic compounds that could also be pursued.
+With additional suggestions from @mattodd, @TomkUCL and @edwintse, this [led to suggestions for compounds to buy and/or make](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/1). There was simultaneous discussion (started by @tmw20653) of potential [cyclic compounds](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/12) that could also be pursued.
 
 The first analysis of [purchaseable](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/6)/synthesisable compounds led to [15 compounds being sent to Diamond for soaking by Joe Newman](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/9) (Nov 2021) but [no hits resulted](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/14) (Jan 2022).  
 
