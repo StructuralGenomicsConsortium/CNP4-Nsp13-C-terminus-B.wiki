@@ -18,6 +18,6 @@ The first analysis of [purchaseable](https://github.com/StructuralGenomicsConsor
 
 ### Available Assays
 
-There is currently (June 2022) no functioning assay for Nsp13 binding anywhere. Discussed [here](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/16).
+There is currently (June 2022) no functioning assay for Nsp13 binding anywhere (other than crystal soaking). Discussed [here](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/16).
 
  
