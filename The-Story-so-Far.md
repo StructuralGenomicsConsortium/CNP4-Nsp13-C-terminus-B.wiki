@@ -11,3 +11,13 @@ The first analysis of [purchaseable](https://github.com/StructuralGenomicsConsor
 ### Prediction of Commercially-available Binders
 
 @kipUNC [docked the entire (40 billion member) Enamine Real library into the fragment pocket and predicted compounds that should be purchased](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/3). Due to the war in Ukraine, not all the molecules could be ordered, so the list (June 2022) is being supplemented. At the same time, @TomkUCL is making some of those that are unavailable.
+
+### Prediction of Compounds with Generative Methods
+
+@kipUNC has been [working on generative methods](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/15) for predicting novel molecules (i.e. not in commercial databases) using generative methods using various training sets and scoring functions. [Triage](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/17) of the suggestions 
+
+### Available Assays
+
+There is currently (June 2022) no functioning assay for Nsp13 binding anywhere. Discussed [here](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/16).
+
+ 
