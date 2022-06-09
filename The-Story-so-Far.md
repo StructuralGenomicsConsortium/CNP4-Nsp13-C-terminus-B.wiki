@@ -1,0 +1,1 @@
+The initial five fragments that were found were analysed by @H-agha and led to the development of a [pharmacophore model](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/2). With additional suggestions from @mattodd, @TomkUCL and @edwintse, this led to suggestions for compounds to buy and/or make.
