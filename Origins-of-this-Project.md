@@ -8,7 +8,7 @@ The project origins lie in a desire to find small molecule inhibitors of SARS-Co
 
 ## Other Sources/Studies of Nsp13 Inhibitors
 
-([Relevant Issue](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/5))
+(Relevant [Issue](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/5) and [Issue](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/10))
 
 An [Oct 2020 _in silico_ study](https://pubs.acs.org/doi/10.1021/acs.jpclett.0c02421) identified two known drugs, [Cepharanthine](https://en.wikipedia.org/wiki/Cepharanthine) and [Lumacaftor](https://en.wikipedia.org/wiki/Lumacaftor), as inhibitors.
 
