@@ -1,0 +1,3 @@
+To see a list of meetings that have happened in this project, click on the "meeting" tag in the Issues tab (i.e. [here](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/labels/Meeting))
+
+There are 30-min weekly UCL-UNC team meetings (usually not recorded, just for bandwidth reasons) and then monthly general catch-ups that include the project's Pharma Champion, and these are recorded and put online.
