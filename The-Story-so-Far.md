@@ -14,7 +14,7 @@ The first analysis of [purchaseable](https://github.com/StructuralGenomicsConsor
 
 ### Prediction of Compounds with Generative Methods
 
-@kipUNC has been [working on generative methods](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/15) for predicting novel molecules (i.e. not in commercial databases) using generative methods using various training sets and scoring functions. [Triage](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/17) of the suggestions 
+@kipUNC has been [working on generative methods](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/15) for predicting novel molecules (i.e. not in commercial databases) using generative methods using various training sets and scoring functions. [Triage](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/17) of the suggestions is happening (June 2022) in advance of purchase.
 
 ### Available Assays
 
