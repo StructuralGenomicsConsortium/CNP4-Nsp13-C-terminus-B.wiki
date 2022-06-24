@@ -35,8 +35,9 @@ Potential allosteric pocket fragments:
 
 **Fig 1.** Residues surrounding the pocket of interest are GL-498, ARG=502, ASN-503, PRO-504, and GLU-591. PDB ID: 5XRL. 
 
+Section 1) Background on the nsp13 
 
-## Section 1) Literature on potential druggable allosteric pockets of SARS-CoV-2 Helicase (nsp13)
+## Section 2) Literature on potential druggable allosteric pockets of SARS-CoV-2 Helicase (nsp13)
 
 
 ### Molecular dynamics simulations of the flexibility and inhibition of SARS-CoV-2 NSP 13 helicase.
