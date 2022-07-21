@@ -1,4 +1,4 @@
-SARS-CoV-2 nsp13 contains one of the most conserved, druggable coronavirus pockets ([preprint](https://www.biorxiv.org/content/10.1101/2021.03.23.436637v1)).
+SARS-CoV-2 nsp13 contains one of the most conserved, druggable coronavirus pockets, overlapping the RNA binding site ([Schapira et al 2021](https://pubs.acs.org/doi/10.1021/acs.jproteome.1c00206)). This project is not targeting that pocket (_@mattodd: though it'd be good to know how comparatively conserved this project's pocket is_).
 
 The five starting fragments for this project arose from a screen described in [this paper](https://www.nature.com/articles/s41467-021-25166-6). The site "C-terminus B", of interest to this project, also has the number "site 16" and the name (007-other) from the FTMap group at UNC Chapel Hill. The structures of all the fragments and the relevant PDBIDs are in the paper [supporting information](https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-021-25166-6/MediaObjects/41467_2021_25166_MOESM1_ESM.pdf). Here's a screenshot of where the fragments are shown bound.
 
