@@ -2,7 +2,7 @@ SARS-CoV-2 nsp13 contains one of the most conserved, druggable coronavirus pocke
 
 The five starting fragments for this project arose from a screen described in [this paper](https://www.nature.com/articles/s41467-021-25166-6). The relevant site was termed "C-terminus B" and is of interest to this project. (this site also has the number "site 16" and the name (007-other) from the FTMap group at UNC Chapel Hill). The structures of all the fragments and the relevant PDBIDs are in the paper [supporting information](https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-021-25166-6/MediaObjects/41467_2021_25166_MOESM1_ESM.pdf). Here's a screenshot of where the fragments are shown bound.
 
-<a href="url"><img src="https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/blob/main/Wiki%20files/C-terminusB.png?raw=true" align="centre" height="300" ></a>
+<a href="url"><img src="https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/blob/main/Wiki%20files/C-terminusB.png?raw=true" align="centre" height="400" ></a>
 
 The project origins lie in a desire to find small molecule inhibitors of SARS-CoV-2 Nsp13 binding to this site of the protein, which could be an allosteric binding site. The aims are to identify these binders either by elaborating the fragments directly, or by using modern computational methods to design new compounds binding to the same site - i.e. using the fragments as a guide to the pocket, but then abandoning the fragment structures themselves.
 
