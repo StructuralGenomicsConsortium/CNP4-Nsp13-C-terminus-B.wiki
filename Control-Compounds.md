@@ -4,4 +4,4 @@ A challenge for Nsp13 assays is the relatively small number of positive controls
 
 Screening of the two prospective libraries in the nsp13 SPR binding assay with follow up in the Calu-3 SARS-CoV-2 assay identified RA-0001335-01 as a compound with micromolar activity (Figure below). The compound has low aqueous solubility, and additional hit expansion in is focused on improving physiochemical properties.
 
-<a href="url"><img src="https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/blob/main/Wiki%20files/RA-0001335-01%20SPR%20and%20Activity.png?raw=true" align="centre" height="300" ></a>
+<a href="url"><img src="https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/blob/main/Wiki%20files/RA-0001335-01%20SPR%20and%20Activity.png?raw=true" align="centre" height="400" ></a>
