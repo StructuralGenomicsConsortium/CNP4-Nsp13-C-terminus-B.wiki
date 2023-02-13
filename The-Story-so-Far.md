@@ -10,7 +10,7 @@ The first analysis of [purchaseable](https://github.com/StructuralGenomicsConsor
 
 ### Prediction of Commercially-available Binders
 
-@kipUNC [docked the entire (40 billion member) Enamine Real library into the fragment pocket and predicted compounds that should be purchased](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/3). Due to the war in Ukraine, not all the molecules could be ordered, so the list (June 2022) is being supplemented. At the same time, @TomkUCL is making some of those that are unavailable.
+@kipUNC [docked the entire (40 billion member) Enamine Real library into the fragment pocket and predicted compounds that should be purchased](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/3). The war in Ukraine made it challenging to obtain all these molecules but the predicted list was refined by Kostya Popov, informed by the structures of the best predicted compounds, leading to a final list of 100 compounds that was ordered from Enamine.
 
 ### Prediction of Compounds with Generative Methods
 
