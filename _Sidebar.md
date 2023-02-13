@@ -24,6 +24,8 @@
 
 [[Control Compounds]]
 
+[[Other Sources/Studies of Nsp13 Binders/Inhibitors]]
+
 ### Sources of Data
 
 [[Sources of Data]]
