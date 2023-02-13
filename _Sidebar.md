@@ -18,6 +18,12 @@
 
 [[Desirable Compounds Not Yet Synthesised]]
 
+### Available Assays and Controls
+
+[[Assays]]
+
+[[Control Compounds]]
+
 ### Sources of Data
 
 [[Sources of Data]]
