@@ -4,7 +4,7 @@ The five starting fragments for this project arose from a screen described in [t
 
 <a href="url"><img src="https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/blob/main/Wiki%20files/C-terminusB.png?raw=true" align="centre" height="400" ></a>
 
-The project origins lie in a desire to find small molecule inhibitors of SARS-CoV-2 Nsp13 binding to this site of the protein, which could be an allosteric binding site. The aims are to identify these binders either by elaborating the fragments directly, or by using modern computational methods to design new compounds binding to the same site - i.e. using the fragments as a guide to the pocket, but then abandoning the fragment structures themselves.
+The project origins lie in a desire to find small molecule inhibitors of SARS-CoV-2 Nsp13 binding to this site of the protein, which could be an allosteric binding site. We refer to this site as "non-canonical" because it is distinct from the sites that bind ATP and RNA, known to be involved in the enzyme's mechanism. Our aims are to identify these binders either by elaborating the fragments directly, or by using modern computational methods to design new compounds binding to the same site - i.e. using the fragments as a guide to the pocket, but then abandoning the fragment structures themselves.
 
 ## Other Sources/Studies of Nsp13 Inhibitors
 
