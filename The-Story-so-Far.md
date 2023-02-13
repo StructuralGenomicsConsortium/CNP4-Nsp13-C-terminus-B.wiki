@@ -16,8 +16,15 @@ The first analysis of [purchaseable](https://github.com/StructuralGenomicsConsor
 
 The use of efficient generative and reinforcement methods for the design of bioactive compounds is a subject of intense current interest.[Korshunova 2022](https://www.nature.com/articles/s42004-022-00733-0). @kipUNC has been [working on generative methods](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/15) for predicting novel molecules (i.e. not in commercial databases) using generative methods using various training sets and scoring functions. [Triage](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/17) of the suggestions is happening (June 2022) in advance of purchase.
 
+### Synthetic Chemistry
+
+A combination of in-house chemical synthesis and comercial procurement is being used. 
+
 ### Available Assays
 
-At the point in the project that a biophysical assay was needed (June 2022) no functioning assay for Nsp13 binding existed anywhere (other than crystal soaking), discussed [here](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/16). Since then Sumera Malik and Tom Knight have set up a functioning surface plasmon resonance (SPR) assay, and similar assays have been reported in the literature.
+At the point in the project that a biophysical assay was needed (June 2022) no functioning assay for Nsp13 binding existed anywhere (other than crystal soaking), discussed [here](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/16). Since then Sumera Malik and Tom Knight have set up a functioning surface plasmon resonance (SPR) assay, and similar assays have been reported in the literature. This assay is being used to complement biochemical assays (e.g. an ATPase assay or an "unwindase" assay).
 
- 
+### Hits Identified
+
+In early 2023, two hits were identified with sufficient promise that a dedicated chemical synthesis campaign was initiated to explore them. It is not yet clear that they are binding to the site relevant to this project.
+
