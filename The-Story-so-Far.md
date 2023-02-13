@@ -20,9 +20,13 @@ The use of efficient generative and reinforcement methods for the design of bioa
 
 A combination of in-house chemical synthesis and comercial procurement is being used. 
 
-### Available Assays
+### Available Assays and Controls
 
 At the point in the project that a biophysical assay was needed (June 2022) no functioning assay for Nsp13 binding existed anywhere (other than crystal soaking), discussed [here](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/16). Since then Sumera Malik and Tom Knight have set up a functioning surface plasmon resonance (SPR) assay, and similar assays have been reported in the literature. This assay is being used to complement biochemical assays (e.g. an ATPase assay or an "unwindase" assay).
+
+A challenge in such assays is the relatively small number of positive controls - known small molecule helicase inhibitors. Viral and human DNA/RNA helicases contain two RecA-like domains that mediate their ATPase and nucleotide unwinding activity. [Helihub](https://openlabnotebooks.org/multiple-sequence-alignment-and-phylogenetic-tree-of-human-and-viral-helicases/), a database of DNA/RNA helicase sequences, small molecule inhibitors, and X-ray structures, was constructed to aid design of prospective helicase inhibitor libraries. Two libraries were designed based on known chemotypes of DNA and RNA helicase inhibitors (Figure 2). An array of 106 analogs of an inhibitor of the human Brr2 RNA helicase was synthesized with a range of substituents around the pyridone core. A second array second array comprised 36 analogs of pritelivir, an HSV DNA helicase inhibitor, and was synthesized with the thiazole sulfonamide core.
+
+<a href="url"><img src="https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/blob/main/Wiki%20files/Helihub%20Targeted%20Library%20Synthesis%202022.png?raw=true" align="centre" height="190" ></a>
 
 ### Hits Identified
 
