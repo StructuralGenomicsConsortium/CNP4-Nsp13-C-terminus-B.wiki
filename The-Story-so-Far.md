@@ -18,6 +18,6 @@ The use of efficient generative and reinforcement methods for the design of bioa
 
 ### Available Assays
 
-There is currently (June 2022) no functioning assay for Nsp13 binding anywhere (other than crystal soaking). Discussed [here](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/16).
+At the point in the project that a biophysical assay was needed (June 2022) no functioning assay for Nsp13 binding existed anywhere (other than crystal soaking), discussed [here](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/16). Since then Sumera Malik and Tom Knight have set up a functioning surface plasmon resonance (SPR) assay, and similar assays have been reported in the literature.
 
  
