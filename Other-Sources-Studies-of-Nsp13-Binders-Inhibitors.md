@@ -16,6 +16,8 @@ A [Nov 2020 molecular docking study](https://www.tandfonline.com/doi/full/10.108
 
 Only a few coronavirus helicase inhibitors have been patented according to this review published in [April 2021](https://www.tandfonline.com/doi/full/10.1080/13543776.2021.1884224). One key patented drug-like compound is SSYA10-001 that interacts with NSP13 via [Y277 and K508](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4136041/).
 
+Identifying SARS-CoV-2 antiviral compounds by screening for small molecule inhibitors of nsp13 helicase, Diffley et al. [10.1042/BCJ20210201](https://portlandpress.com/biochemj/article/478/13/2405/229147/Identifying-SARS-CoV-2-antiviral-compounds-by)
+
 
 ### 2022
 
