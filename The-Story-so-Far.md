@@ -26,5 +26,6 @@ For details of the methods used, see the link on the right.
 
 ### Hits Identified
 
-In early 2023, two hits were identified with sufficient promise that a dedicated chemical synthesis campaign was initiated to explore them. It is not yet clear that they are binding to the site relevant to this project.
+In early 2023, [three hits (below) were identified with sufficient promise that a dedicated chemical synthesis campaign was initiated to explore them](https://openlabnotebooks.org/identification-of-n-oxide-containing-helicase-inhibitors-by-large-scale-virtual-screening/). It is not yet clear that they are binding to the site relevant to this project.
 
+<a href="url"><img src="https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/blob/main/FIle%20Diary/2023/N-oxide%20hits%20Feb%202023/RA0001264_RA0001283_RA0001263.png?raw=true" align="centre" height="300" ></a>
