@@ -1,0 +1,2 @@
+
+Slides summarising progress towards some of these novel cores may be found in multiple meetings, e.g. [here](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/39#issuecomment-1587951259).
