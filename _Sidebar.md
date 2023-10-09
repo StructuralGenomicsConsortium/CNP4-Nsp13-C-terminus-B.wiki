@@ -11,6 +11,12 @@
 
 [[Biological Data Not Yet Incorporated into this Wiki]]
 
+### Generative Predictions vs Docking
+
+[[Strategy and Comparison of Approaches]]
+
+[[Enumeration of Libraries Around Novel Cores]]
+
 ### Synthetic Chemistry
 [[Synthetic Chemistry Overview]]
 
