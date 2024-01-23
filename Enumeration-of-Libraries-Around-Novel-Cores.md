@@ -18,6 +18,10 @@ iv) Screen the same library vs multiple other proteins to identify potential use
 
 6) This approach ultimately can help demonstrate the practical usefulness of novel synthetic methods by _screening for protein_.
 
+The workflow can be summarised as follows
+
+![Enumerated Cores Scheme](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/assets/4386101/45f35794-4eac-4b36-b100-cf400ae943f3)
+
 ### Progress To Date
 
 
