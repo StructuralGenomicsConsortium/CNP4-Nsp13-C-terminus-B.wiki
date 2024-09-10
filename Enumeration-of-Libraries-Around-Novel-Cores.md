@@ -31,4 +31,4 @@ Sometimes suggestions made are structurally complicated, and are made simpler by
 
 ### Relevant Literature
 
-2023 [A Mechanism to Open Academic Chemistry to High-Throughput Virtual Screening](https://chemrxiv.org/engage/chemrxiv/article-details/65722dbb29a13c4d47ed3863)
+2023 [A Mechanism to Open Academic Chemistry to High-Throughput Virtual Screening](https://chemrxiv.org/engage/chemrxiv/article-details/65722dbb29a13c4d47ed3863) now published [here](https://www.nature.com/articles/s41597-024-03443-5#Sec1).
