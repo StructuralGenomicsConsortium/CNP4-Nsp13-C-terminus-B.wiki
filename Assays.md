@@ -1,1 +1,3 @@
 At the point in the project that a biophysical assay was needed (June 2022) no functioning assay for Nsp13 binding existed anywhere (other than crystal soaking), discussed [here](https://github.com/StructuralGenomicsConsortium/CNP4-Nsp13-C-terminus-B/issues/16). Since then Sumera Malik and Tom Knight have set up a functioning surface plasmon resonance (SPR) assay, and similar assays have been reported in the literature. This assay is being used to complement biochemical assays (e.g. an ATPase assay or an "unwindase" assay).
+
+Note Sept 2024 the catalytic efficiency of Nsp13 helicase (SARS 1) depends on the construct/tag used, e.g. [here](https://www.cellmolbiol.org/index.php/CMB/article/view/585).
